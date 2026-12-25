@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+venv311/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+Screenshot*.png
+image_jpg/
+
+# Test and debug images
+debug_texture.jpg
+epsilon_test_*.jpg
+temp.jpg
+
+# Generated output
+output/
+static/uploads/*
+static/protected/*
+
+# Keep required folders
+!static/uploads/.gitkeep
+!static/protected/.gitkeep
